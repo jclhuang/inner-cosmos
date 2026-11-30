@@ -1,6 +1,41 @@
 {
- "fetched": "2026-11-29",
+ "fetched": "2026-11-30",
  "videos": [
+  {
+   "id": "NyGoyz-xmas",
+   "title": "你以為看見了真實世界？那是一場受控的幻覺",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/NyGoyz-xmas",
+   "published": "2026-11-29T11:00:03+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/NyGoyz-xmas/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "brainmind",
+    "time"
+   ],
+   "nodes": [
+    "indra",
+    "selfmodel"
+   ]
+  },
+  {
+   "id": "jIvRV3qyiSk",
+   "title": "你感到的恐懼，可能根本就不存在",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/jIvRV3qyiSk",
+   "published": "2026-11-29T04:00:37+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jIvRV3qyiSk/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "howmed",
+    "hologram"
+   ],
+   "nodes": [
+    "indra"
+   ]
+  },
   {
    "id": "h-DB-JXA3g0",
    "title": "一切唯心造？這是對佛教最大的誤解",
