@@ -1,6 +1,57 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "videos": [
+  {
+   "id": "mGAiIkY-HL0",
+   "title": "根本不存在上帝視角：沒有一顆寶珠能跳到網外",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/mGAiIkY-HL0",
+   "published": "2026-12-01T04:00:29+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/mGAiIkY-HL0/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "howmed",
+    "plasticity"
+   ],
+   "nodes": [
+    "indra"
+   ]
+  },
+  {
+   "id": "LAd8z7goNSQ",
+   "title": "佛不是神，是徹底醒過來的你",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/LAd8z7goNSQ",
+   "published": "2026-11-30T11:00:34+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/LAd8z7goNSQ/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "aibuddha",
+    "howmed"
+   ],
+   "nodes": [
+    "indra"
+   ]
+  },
+  {
+   "id": "z11lx8-oyek",
+   "title": "什麼是「一切唯心造」？用電影院一次聽懂",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/z11lx8-oyek",
+   "published": "2026-11-30T04:00:01+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/z11lx8-oyek/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "aiconscious",
+    "howmed"
+   ],
+   "nodes": [
+    "indra"
+   ]
+  },
   {
    "id": "NyGoyz-xmas",
    "title": "你以為看見了真實世界？那是一場受控的幻覺",
