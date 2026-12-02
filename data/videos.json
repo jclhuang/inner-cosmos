@@ -1,6 +1,59 @@
 {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "videos": [
+  {
+   "id": "3_4mlobcdl0",
+   "title": "為何你很難對別人的苦視而不見？",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/3_4mlobcdl0",
+   "published": "2026-12-02T11:00:36+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/3_4mlobcdl0/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "howmed",
+    "hologram"
+   ],
+   "nodes": [
+    "indra",
+    "cibei"
+   ]
+  },
+  {
+   "id": "cAvThW8-_QE",
+   "title": "你不是看風景的人，你就是這張網",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/cAvThW8-_QE",
+   "published": "2026-12-02T04:00:02+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/cAvThW8-_QE/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "hologram",
+    "mindmade",
+    "howmed"
+   ],
+   "nodes": [
+    "indra",
+    "holo"
+   ]
+  },
+  {
+   "id": "VwVTmFEYGy8",
+   "title": "沒有孤立的東西，只有互相成就的網",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/VwVTmFEYGy8",
+   "published": "2026-12-01T11:00:13+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/VwVTmFEYGy8/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "howmed",
+    "prove"
+   ],
+   "nodes": [
+    "indra"
+   ]
+  },
   {
    "id": "mGAiIkY-HL0",
    "title": "根本不存在上帝視角：沒有一顆寶珠能跳到網外",
