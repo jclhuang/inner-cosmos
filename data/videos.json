@@ -1,6 +1,40 @@
 {
- "fetched": "2026-12-02",
+ "fetched": "2026-12-03",
  "videos": [
+  {
+   "id": "hBCtZdp_tAQ",
+   "title": "找一片葉子，看十秒鐘",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/hBCtZdp_tAQ",
+   "published": "2026-12-03T11:00:25+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/hBCtZdp_tAQ/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "howmed",
+    "hologram"
+   ],
+   "nodes": [
+    "indra"
+   ]
+  },
+  {
+   "id": "OqL7LUcQfHc",
+   "title": "生活中的每一個人，都可以是你的老師",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/OqL7LUcQfHc",
+   "published": "2026-12-03T04:00:22+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OqL7LUcQfHc/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "mindmade",
+    "buddhanature",
+    "howmed"
+   ],
+   "nodes": [
+    "indra"
+   ]
+  },
   {
    "id": "3_4mlobcdl0",
    "title": "為何你很難對別人的苦視而不見？",
