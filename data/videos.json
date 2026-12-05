@@ -1,6 +1,25 @@
 {
- "fetched": "2026-12-03",
+ "fetched": "2026-12-05",
  "videos": [
+  {
+   "id": "9stKS1T46O8",
+   "title": "宇宙是一台電腦嗎？華嚴經的「因陀羅網」與易經的「0 與 1」｜上集",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=9stKS1T46O8",
+   "published": "2026-12-04T11:00:06+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9stKS1T46O8/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "entangle",
+    "hologram",
+    "emptiness"
+   ],
+   "nodes": [
+    "indra",
+    "entangle",
+    "holo"
+   ]
+  },
   {
    "id": "hBCtZdp_tAQ",
    "title": "找一片葉子，看十秒鐘",
