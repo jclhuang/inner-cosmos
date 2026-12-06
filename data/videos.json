@@ -1,6 +1,24 @@
 {
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "videos": [
+  {
+   "id": "FVQ7L__PGvY",
+   "title": "遠方那座山，其實還沒被畫出來",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/FVQ7L__PGvY",
+   "published": "2026-12-05T11:00:17+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/FVQ7L__PGvY/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "bigbang",
+    "aimind",
+    "prove"
+   ],
+   "nodes": [
+    "indra",
+    "holo"
+   ]
+  },
   {
    "id": "9stKS1T46O8",
    "title": "宇宙是一台電腦嗎？華嚴經的「因陀羅網」與易經的「0 與 1」｜上集",
