@@ -1,6 +1,24 @@
 {
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "videos": [
+  {
+   "id": "LaALxMnU8cs",
+   "title": "一雙手套，看懂量子糾纏",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/LaALxMnU8cs",
+   "published": "2026-12-06T11:00:21+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/LaALxMnU8cs/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "entangle",
+    "quantumempty",
+    "bigbang"
+   ],
+   "nodes": [
+    "entangle",
+    "holo"
+   ]
+  },
   {
    "id": "FVQ7L__PGvY",
    "title": "遠方那座山，其實還沒被畫出來",
