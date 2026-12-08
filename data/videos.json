@@ -1,6 +1,21 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "videos": [
+  {
+   "id": "DX-K8NLO4is",
+   "title": "三千年前，古人就發明了二進位？",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/DX-K8NLO4is",
+   "published": "2026-12-07T11:00:34+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DX-K8NLO4is/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "aimind"
+   ],
+   "nodes": [
+    "holo"
+   ]
+  },
   {
    "id": "LaALxMnU8cs",
    "title": "一雙手套，看懂量子糾纏",
