@@ -1,6 +1,24 @@
 {
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "videos": [
+  {
+   "id": "ORbnB2Zyr6w",
+   "title": "一碗白飯，映照著整個世界",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/ORbnB2Zyr6w",
+   "published": "2026-12-08T11:00:18+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/ORbnB2Zyr6w/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "hologram",
+    "aimind",
+    "mindmade"
+   ],
+   "nodes": [
+    "indra",
+    "holo"
+   ]
+  },
   {
    "id": "DX-K8NLO4is",
    "title": "三千年前，古人就發明了二進位？",
