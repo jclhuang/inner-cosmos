@@ -1,6 +1,24 @@
 {
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "videos": [
+  {
+   "id": "hYWmWog16j8",
+   "title": "宇宙是一台電腦嗎？下集 ｜你的心當機了嗎？六祖壇經 × 維摩詰經EP2",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=hYWmWog16j8",
+   "published": "2026-12-11T12:00:07+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/hYWmWog16j8/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "emergence",
+    "aimind",
+    "medbrain"
+   ],
+   "nodes": [
+    "selfmodel",
+    "holo"
+   ]
+  },
   {
    "id": "eGJZjamS-x4",
    "title": "易經不是用來算命，而是教你應對改變",
