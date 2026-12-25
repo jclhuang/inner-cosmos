@@ -1,6 +1,42 @@
 {
- "fetched": "2026-12-18",
+ "fetched": "2026-12-25",
  "videos": [
+  {
+   "id": "Kg5gpsc_pxU",
+   "title": "時間不會流動？物理學最前沿，撞見了莊子｜極大＝極小＝空（上集）",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=Kg5gpsc_pxU",
+   "published": "2026-12-25T12:00:32+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/Kg5gpsc_pxU/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "time",
+    "plasticity",
+    "perception"
+   ],
+   "nodes": [
+    "indra",
+    "holo"
+   ]
+  },
+  {
+   "id": "b8A9GrUwWK0",
+   "title": "時間不會流動？物理學最前沿，撞見了莊子｜極大＝極小＝空（上集）",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=b8A9GrUwWK0",
+   "published": "2026-12-25T04:00:10+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/b8A9GrUwWK0/hqdefault.jpg",
+   "channel": "hengyi",
+   "qa": [
+    "time",
+    "plasticity",
+    "perception"
+   ],
+   "nodes": [
+    "indra",
+    "holo"
+   ]
+  },
   {
    "id": "EQ8AP-T1a0Y",
    "title": "煩惱不是你，只是從鏡子前走過的影子｜六祖慧能",
